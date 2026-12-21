@@ -12,8 +12,11 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
-
+ add=lambda a,b: a+b
+print("Sum of given is",add(int(input("Enter any number")),int(input('Enter any number'))))
 ## Output
 
+
+Successfully wrote a Python program that defines a lambda function which takes two arguments a and b, and returns their sum.
 ## Result
+Successfully wrote a Python program that defines a lambda function which takes two arguments a and b, and returns their sum.
