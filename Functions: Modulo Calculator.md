@@ -12,11 +12,14 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
- add=lambda a,b: a+b
-print("Sum of given is",add(int(input("Enter any number")),int(input('Enter any number'))))
+def result(a,b):
+    return a%b
+print("Reminder is",result(int(input("Enter numerator:")),int(input("Enter Denominator:"))))
 ## Output
 
+<img width="866" height="168" alt="image" src="https://github.com/user-attachments/assets/4946261c-481c-456a-8825-751ab613df47" />
 
-Successfully wrote a Python program that defines a lambda function which takes two arguments a and b, and returns their sum.
 ## Result
-Successfully wrote a Python program that defines a lambda function which takes two arguments a and b, and returns their sum.
+
+Successfully wrote a Python program that defines a function which accepts two values and returns their modulo using the % operator.
+
