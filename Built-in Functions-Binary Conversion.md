@@ -10,8 +10,12 @@ To write a Python program to convert the number **16** into its **binary represe
 
 ## 🧾 Program
 
-Add Code Here
-
+def result(a,b):
+    return a%b
+print("Reminder is",result(int(input("Enter numerator:")),int(input("Enter Denominator:"))))
 ## Output
 
+<img width="866" height="168" alt="image" src="https://github.com/user-attachments/assets/7579a6f4-466f-47d0-a092-6af102f9aea7" />
+
 ## Result
+Successfully wrote a Python program that defines a function which accepts two values and returns their modulo using the % operator.
